@@ -1,0 +1,13 @@
+# FlexiAPI .gitignore
+/sql
+sql/*
+/.env
+/.vscode
+/.idea
+/exports
+/config/config.example.php
+/config/flexiapi.example.php
+/public/storage
+/storage/logs
+/storage/cache
+/storage/uploads

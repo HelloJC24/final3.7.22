@@ -1,0 +1,27 @@
+name: flexiapi
+type: php:8.0
+
+web:
+    locations:
+        "/":
+            root: "public"
+            passthru: "/index.php"
+
+disk: 2048
+
+mounts:
+    "/storage/logs":
+        source: local
+        source_path: "logs"
+    "/storage/cache":
+        source: local
+        source_path: "cache"
+
+build:
+    flavor: composer
+
+hooks:
+    build: |
+        set -e
+    deploy: |
+        flexiapi setup --non-interactive

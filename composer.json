@@ -1,0 +1,21 @@
+{
+    "name": "project/testfinal",
+    "description": "FlexiAPI project: testfinal",
+    "type": "project",
+    "require": {
+        "php": ">=8.0",
+        "ext-pdo": "*",
+        "ext-pdo_mysql": "*",
+        "ext-openssl": "*",
+        "ext-json": "*",
+        "uptura-official/flexiapi": "^3.7"
+    },
+    "autoload": {
+        "psr-4": {
+            "FlexiAPI\\Endpoints\\": "endpoints/"
+        }
+    },
+    "scripts": {
+        "flexiapi": "bin/flexiapi"
+    }
+}

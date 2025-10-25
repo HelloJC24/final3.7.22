@@ -1,0 +1,98 @@
+{
+    "packages": [
+        {
+            "name": "uptura-official/flexiapi",
+            "version": "v3.7.23",
+            "version_normalized": "3.7.23.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/Uptura/flexiapi.git",
+                "reference": "046169c9c83584d18f45e6ba739e8a6bffbd1837"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/Uptura/flexiapi/zipball/046169c9c83584d18f45e6ba739e8a6bffbd1837",
+                "reference": "046169c9c83584d18f45e6ba739e8a6bffbd1837",
+                "shasum": ""
+            },
+            "require": {
+                "ext-json": "*",
+                "ext-openssl": "*",
+                "ext-pdo": "*",
+                "ext-pdo_mysql": "*",
+                "php": ">=8.0"
+            },
+            "require-dev": {
+                "phpstan/phpstan": "^1.0",
+                "phpunit/phpunit": "^9.0"
+            },
+            "suggest": {
+                "ext-curl": "For HTTP client functionality",
+                "ext-mbstring": "For enhanced string handling",
+                "ext-mysqli": "For enhanced MySQL performance"
+            },
+            "time": "2025-10-25T14:02:26+00:00",
+            "bin": [
+                "bin/flexiapi"
+            ],
+            "type": "library",
+            "extra": {
+                "flexiapi": {
+                    "minimum-php": "8.0.0",
+                    "cache-buster": "2025-10-24-NUCLEAR-fix",
+                    "build-timestamp": "2025-10-24T23:45:00Z",
+                    "framework-version": "3.7.22",
+                    "required-extensions": [
+                        "pdo",
+                        "pdo_mysql",
+                        "openssl",
+                        "json"
+                    ]
+                },
+                "branch-alias": {
+                    "dev-main": "3.7.x-dev"
+                }
+            },
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "FlexiAPI\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Uptura Development Team",
+                    "email": "dev@uptura.com",
+                    "homepage": "https://uptura-tech.com",
+                    "role": "Developer"
+                }
+            ],
+            "description": "FlexiAPI - A powerful CLI-based framework for rapid REST API development with zero configuration",
+            "homepage": "https://github.com/Uptura/flexiapi",
+            "keywords": [
+                "api",
+                "cli",
+                "crud",
+                "framework",
+                "jwt",
+                "mysql",
+                "php8",
+                "rapid-development",
+                "rest"
+            ],
+            "support": {
+                "docs": "https://github.com/Uptura/flexiapi#readme",
+                "email": "support@uptura-tech.com",
+                "issues": "https://github.com/Uptura/flexiapi/issues",
+                "source": "https://github.com/Uptura/flexiapi"
+            },
+            "install-path": "../uptura-official/flexiapi"
+        }
+    ],
+    "dev": false,
+    "dev-package-names": []
+}

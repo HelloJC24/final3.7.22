@@ -1,0 +1,35 @@
+{
+    "name": "FlexiAPI Project",
+    "description": "A FlexiAPI REST API project ready for deployment",
+    "repository": "https://github.com/your-username/your-project",
+    "keywords": [
+        "php",
+        "api",
+        "rest",
+        "flexiapi"
+    ],
+    "env": {
+        "APP_KEY": {
+            "description": "Application encryption key",
+            "generator": "secret"
+        },
+        "DB_HOST": {
+            "description": "Database host",
+            "value": "localhost"
+        },
+        "DB_DATABASE": {
+            "description": "Database name"
+        },
+        "DB_USERNAME": {
+            "description": "Database username"
+        },
+        "DB_PASSWORD": {
+            "description": "Database password"
+        }
+    },
+    "buildpacks": [
+        {
+            "url": "heroku/php"
+        }
+    ]
+}
